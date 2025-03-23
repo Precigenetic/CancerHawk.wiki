@@ -17,6 +17,8 @@ Some papers using TCGA / Pan Cancer Atlas: https://www.cell.com/pb-assets/consor
 
 With that, here is the actual portal: https://portal.gdc.cancer.gov/. 
 
+Here's a colab notebook i have just started, and is also on the main branch https://colab.research.google.com/drive/1TZk2Htwac2pH1qT8g58Ah3ciOGCPrBIz?usp=sharing 
+
 I am starting with Brain and Blood. Breast and Lung are great starting points too.
 
 There is an interesting new update to TCGA, that allows you to pre-visualize a decent amount of scRNA-seq data: https://docs.gdc.cancer.gov/Data_Portal/Release_Notes/Data_Portal_Release_Notes/#release-240. 
