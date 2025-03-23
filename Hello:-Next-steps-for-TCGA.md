@@ -25,6 +25,6 @@ There is an interesting new update to TCGA, that allows you to pre-visualize a d
 (scRNA-seq means RNA sequencing at single-cell level, i.e. each cell has its own RNA sequencing, and the cells are identified by a pkey called 'cellular barcode' and it is just a string with A's T's G's and C's.)
 
 See you on the other side. 
-
+colab nb https://colab.research.google.com/drive/1TZk2Htwac2pH1qT8g58Ah3ciOGCPrBIz?usp=sharing
 
 FOR THE LOVE OF GOD. DO NOT USE R CODE IN THIS REPO. ONLY PYTHON. OR ANY OTHER LANGUAGE.
